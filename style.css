@@ -183,16 +183,33 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 .timer-task{font-size:15px;color:#A1A1A6}
 
 /* duo */
-.pin-duo{height:1800px;background:var(--grey)}
+.pin-duo{height:2600px;background:var(--grey)}
 .duo-copy{display:flex;flex-direction:column;gap:22px}
 .badges{display:flex;flex-wrap:wrap;gap:10px}
 .badge{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;border-radius:18px;background:#fff;box-shadow:inset 0 0 0 1px #D2D2D7;font-size:14px;font-weight:500}
 .badge-dark{background:var(--ink);color:#fff;box-shadow:none}
-.duo-wrap{display:flex;justify-content:center;perspective:2000px}
-.duo{position:relative;width:560px;max-width:100%;height:500px;display:flex}
-.duo-left,.duo-right{position:relative;flex:1 1 0;min-width:0;background:#0B0F11;box-shadow:0 40px 80px -30px rgba(0,0,0,.45)}
-.duo-left{padding:10px 2px 10px 10px;border-radius:40px 6px 6px 40px}
-.duo-right{padding:10px 10px 10px 2px;border-radius:6px 40px 40px 6px;transform-origin:0% 50%}
+.duo-wrap{display:flex;justify-content:center;perspective:2200px;perspective-origin:50% 35%}
+.duo{position:relative;width:560px;max-width:100%;height:500px;display:flex;transform-style:preserve-3d}
+.duo-left,.duo-right{position:relative;flex:1 1 0;min-width:0}
+.duo-left{padding:10px 2px 10px 10px;border-radius:40px 6px 6px 40px;background:#0B0F11;box-shadow:0 40px 80px -30px rgba(0,0,0,.45)}
+.duo-right{transform-origin:0% 50%;transform-style:preserve-3d}
+.duo-face,.duo-back{background:#0B0F11;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.duo-face{position:relative;height:100%;padding:10px 10px 10px 2px;border-radius:6px 40px 40px 6px;box-shadow:0 40px 80px -30px rgba(0,0,0,.45)}
+.duo-back{position:absolute;inset:0;padding:10px 2px 10px 10px;border-radius:40px 6px 6px 40px;transform:rotateY(180deg)}
+.duo-shade-l,.duo-shade-r,.duo-glare{position:absolute;pointer-events:none;opacity:0}
+.duo-shade-l{inset:0;z-index:3;border-radius:inherit;background:linear-gradient(90deg,rgba(0,0,0,.15),rgba(0,0,0,.75))}
+.duo-shade-r{inset:0;border-radius:inherit;background:linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.35))}
+.duo-glare{inset:10px 10px 10px 2px;border-radius:2px 31px 31px 2px;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.16) 48%,transparent 62%);background-size:300% 100%;background-position:100% 0}
+.cover{height:100%;border-radius:31px 2px 2px 31px;background:radial-gradient(120% 60% at 20% 0%,#26323A,transparent 70%),linear-gradient(160deg,#1D262B,#11181C);padding:34px 22px 0;display:flex;flex-direction:column;gap:6px;color:#EEF3F4;overflow:hidden}
+.cover-clock{font-size:64px;font-weight:300;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.cover-date{font-size:12px;color:#8E9AA0}
+.cover-hl{margin-top:26px;font-family:var(--serif);font-size:24px;line-height:1.05;letter-spacing:-.02em}
+.cover-next{margin-top:auto;display:flex;flex-direction:column;gap:6px;padding:14px 16px;border-radius:18px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+.cover-lbl{font-size:10.5px;color:#8E9AA0;text-transform:uppercase;letter-spacing:.06em}
+.cover-task{font-size:14px;font-weight:500}
+.cover-bar{height:3px;border-radius:2px;background:#2A353B;overflow:hidden}
+.cover-bar i{display:block;width:35%;height:100%;background:#7FA7D9}
+.cover-hint{padding:14px 0 18px;text-align:center;font-size:11px;color:#76848A}
 .duo-screen{height:100%;overflow:hidden;display:flex;flex-direction:column;color:#EEF3F4}
 .duo-screen-l{border-radius:31px 2px 2px 31px;background:linear-gradient(160deg,#1D262B,#11181C);padding:30px 14px 0 20px;gap:14px}
 .duo-screen-r{border-radius:2px 31px 31px 2px;background:linear-gradient(160deg,#1A2227,#10171B);padding:30px 18px 0 10px;gap:12px}
@@ -271,9 +288,31 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
   @keyframes heroCopy{from{opacity:1;transform:none}to{opacity:0;transform:translateY(-80px) scale(.94)}}
   @keyframes heroDevice{from{transform:perspective(1800px) translateY(40px) rotateX(26deg) scale(.84)}to{transform:perspective(1800px) translateY(-330px) rotateX(0deg) scale(1)}}
 
-  .duo-right{animation:unfold linear both;animation-timeline:--duo;animation-range:contain 8% contain 62%}
-  .duo-left{animation:slideOpen linear both;animation-timeline:--duo;animation-range:contain 8% contain 62%}
-  .duo-copy{animation:rise linear both;animation-timeline:--duo;animation-range:contain 0% contain 22%}
+  /* iPhone Duo: arrives folded and angled, turns to face you, swings open on the hinge, then the day fills in */
+  .duo-copy{animation:rise linear both;animation-timeline:--duo;animation-range:contain 0% contain 18%}
+  .duo{animation:duoDevice linear both;animation-timeline:--duo;animation-range:contain 0% contain 66%}
+  .duo-right{animation:duoOpen cubic-bezier(.5,0,.2,1) both;animation-timeline:--duo;animation-range:contain 22% contain 62%}
+  .duo-shade-r{animation:shadeR linear both;animation-timeline:--duo;animation-range:contain 22% contain 62%}
+  .duo-shade-l{animation:shadeL linear both;animation-timeline:--duo;animation-range:contain 22% contain 62%}
+  .duo-glare{animation:glare linear both;animation-timeline:--duo;animation-range:contain 44% contain 68%}
+  .duo-hinge{animation:hingeGlow linear both;animation-timeline:--duo;animation-range:contain 22% contain 66%}
+  #duo-sched .blk{animation:blkIn cubic-bezier(.2,.8,.2,1) both;animation-timeline:--duo;animation-range:contain calc(58% + var(--i) * 3%) contain calc(68% + var(--i) * 3%)}
+  .duo .drow{animation:rowSlide cubic-bezier(.2,.8,.2,1) both;animation-timeline:--duo;animation-range:contain calc(54% + var(--i) * 3%) contain calc(64% + var(--i) * 3%)}
+  #duo-sched .now{transform-origin:0 50%;animation:nowIn linear both;animation-timeline:--duo;animation-range:contain 80% contain 88%}
+  .duo-copy .badge-dark{animation:badgePop cubic-bezier(.3,1.5,.5,1) both;animation-timeline:--duo;animation-range:contain 62% contain 72%}
+  @keyframes duoDevice{
+    0%{transform:translateX(25%) translateY(60px) rotateX(18deg) rotateY(-24deg) rotateZ(-5deg) scale(.82)}
+    34%{transform:translateX(25%) translateY(0) rotateX(6deg) rotateY(-8deg) rotateZ(0deg) scale(.94)}
+    100%{transform:none}}
+  @keyframes duoOpen{from{transform:translateZ(2px) rotateY(-180deg)}to{transform:translateZ(0) rotateY(0deg)}}
+  @keyframes shadeR{0%{opacity:1}50%{opacity:.75}100%{opacity:0}}
+  @keyframes shadeL{0%{opacity:1}70%{opacity:.4}100%{opacity:0}}
+  @keyframes glare{0%{opacity:0;background-position:100% 0}30%{opacity:1}100%{opacity:0;background-position:0% 0}}
+  @keyframes hingeGlow{0%,40%{opacity:0}80%{opacity:1}100%{opacity:.7}}
+  @keyframes blkIn{from{opacity:0;transform:translateX(28px) scale(.96)}to{opacity:1;transform:none}}
+  @keyframes rowSlide{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  @keyframes nowIn{from{opacity:0;transform:scaleX(0)}to{opacity:1;transform:none}}
+  @keyframes badgePop{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:none}}
   @keyframes unfold{from{transform:rotateY(-90deg)}to{transform:rotateY(0deg)}}
   @keyframes slideOpen{from{transform:translateX(50%)}to{transform:none}}
 
@@ -320,7 +359,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 
 @media (prefers-reduced-motion:reduce){
   html,body{scroll-behavior:auto}
-  .ring,.unspin,.duo-right,.duo-left,.duo-copy,.hero-copy,.hero-device,.day-out,.month-in,.mr0,.mr1,.mr2,.mr3,.g1,.g2,.g3,.g4,.ringfill,.mins,.lit,.reveal{animation:none!important}
+  .ring,.unspin,.duo-right,.duo-left,#duo-sched .blk,.duo .drow,#duo-sched .now,.duo-copy .badge-dark,.duo,.duo-shade-r,.duo-shade-l,.duo-glare,.duo-hinge,.duo-copy,.hero-copy,.hero-device,.day-out,.month-in,.mr0,.mr1,.mr2,.mr3,.g1,.g2,.g3,.g4,.ringfill,.mins,.lit,.reveal{animation:none!important}
   .pin-hero,.pin-free,.pin-orbit,.pin-focus,.pin-duo{height:auto}
   .stage{position:relative;height:auto;min-height:0;max-height:none;padding-top:120px;padding-bottom:120px}
   .stage-hero{height:auto;padding-bottom:80px}
@@ -336,7 +375,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
   .ow1,.ow2,.ow3,.ow4{display:none}
   .ow5{opacity:1;animation:none!important}
   .orbit-words{height:auto}.orbit-words span{position:static}
-  .g1,.g2,.g3,.g4,.duo-left,.duo-right,.duo-copy{animation:none!important}
+  .g1,.g2,.g3,.g4,.duo-left,.duo-right,.duo-copy,#duo-sched .blk,.duo .drow,#duo-sched .now,.duo-copy .badge-dark,.duo,.duo-shade-r,.duo-shade-l,.duo-glare,.duo-hinge{animation:none!important}
   .orbit{width:72%}
   .chip{padding:8px 11px;font-size:12px;gap:6px;border-radius:12px}
   .chip-dark span{font-size:11px}

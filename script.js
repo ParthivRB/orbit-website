@@ -63,12 +63,14 @@
      [180, 60, 'Lunch with Rohan', '12:00', '#E3A07C'],
      [330, 45, 'Design review', '2:30', '#A9B4B9'],
      [420, 30, 'Call with Sam', '4:00', '#B79CE0'],
-     [450, 30, 'Run', '4:30', '#8CC79A']].forEach(function (b) {
+     [450, 30, 'Run', '4:30', '#8CC79A']].forEach(function (b, bi) {
       var blk = el('div', null,
         'position:absolute;left:52px;right:0;top:' + (Math.round(b[0] * scale / 60) + 1) + 'px;height:' + (Math.round(b[1] * scale / 60) - 3) +
         'px;padding:4px 9px;border-radius:6px;display:flex;align-items:center;justify-content:space-between;gap:8px;overflow:hidden;font-size:11px;color:#EEF3F4;background:' +
         b[4] + '26;border-left:2px solid ' + b[4]);
       blk.appendChild(el('span', null, 'font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis', b[2]));
+      blk.className = 'blk';
+      blk.style.setProperty('--i', bi);
       if (withTime) blk.appendChild(el('span', null, 'opacity:.65;white-space:nowrap', b[3]));
       container.appendChild(blk);
     });
@@ -76,6 +78,7 @@
   sched(document.getElementById('hero-sched'), 46, true);
   document.getElementById('hero-sched').appendChild(el('div', 'now'));
   sched(document.getElementById('duo-sched'), 46, false);
+  document.getElementById('duo-sched').appendChild(el('div', 'now'));
 
   (function month() {
     var P = { sage: '#7E9A8F', cyan: '#4FA9C4', coral: '#CF6E66', purple: '#8E79C4', mustard: '#BFA24E', taupe: '#9C8274', red: '#C9484F' };
@@ -160,6 +163,7 @@
     // duo groups (display only)
     var dg = document.getElementById('duo-groups');
     dg.textContent = '';
+    var rowIndex = 0;
     GROUPS.forEach(function (name, gi) {
       var tasks = RAW.filter(function (t) { return t.g === gi; });
       var g = el('div', 'grp');
@@ -197,6 +201,7 @@
         g.appendChild(row);
 
         var dr = el('div', 'drow');
+        dr.style.setProperty('--i', rowIndex++);
         dr.appendChild(el('span', null, 'flex:0 0 auto;width:16px;height:16px;border-radius:50%;' +
           (isDone ? 'background:#EEF3F4;border:1.5px solid #EEF3F4' : 'border:1.5px solid #C9D2D6')));
         dr.appendChild(el('span', 'drow-t', isDone ? 'color:#76848A;text-decoration:line-through' : null, t.title));
