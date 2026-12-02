@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orbit: tasks, calendar, focus and habits in one free app</title>
+<meta name="description" content="Tasks, calendar, focus timer, habits and countdowns in one app for iPhone. Completely free. No account, no tracking.">
+<meta name="theme-color" content="#F5F5F7">
+<link rel="icon" type="image/png" href="img/icon-64.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Orbit. Today, handled.">
+<meta property="og:description" content="Tasks, calendar, focus timer, habits and countdowns in one app. Completely free.">
+<meta property="og:image" content="img/icon-256.png">
+<meta name="twitter:card" content="summary">
+<!-- Once Orbit is on the App Store, put its numeric id here so Safari on iPhone shows an "Open / Get" banner:
+<meta name="apple-itunes-app" content="app-id=0000000000">
+-->
+<link rel="preload" href="fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+<!-- NAV -->
+<header class="nav">
+  <div class="nav-in">
+    <a href="#top" class="brand">
+      <svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4.5 18.2c1.1-4.6 8.4-9.3 15.6-10.1 5.5-.6 9 .9 8.3 4.3-.9 4.4-8.1 9.1-15.5 10.2-5.6.8-9.1-.6-8.4-4.4z" stroke="#1D1D1F" stroke-width="1.8" stroke-linecap="round"/><circle cx="16" cy="15.2" r="4.4" fill="#1D1D1F"/><circle cx="26.6" cy="8" r="2.4" fill="#C8461A"/></svg>
+      Orbit
+    </a>
+    <div class="nav-right">
+      <nav aria-label="Main" class="navlinks">
+        <a href="#free">Pricing</a>
+        <a href="#features">Features</a>
+        <a href="#ios">iPhone</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+      <a href="#get" class="pill pill-sm" data-download>Get Orbit</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="top" class="pin pin-hero">
+  <div class="stage stage-hero">
+    <div class="hero-copy">
+      <span class="eyebrow-plain">Orbit</span>
+      <h1>Today, handled.</h1>
+      <p class="lede">Tasks, calendar, focus timer, habits and countdowns in one app. Completely free.</p>
+      <span class="small-muted">Available for iOS · Optimized for iPhone Duo</span>
+      <div class="cta-row">
+        <a href="#get" class="pill pill-lg" data-download>Get Orbit free</a>
+        <a href="#features" class="watch">
+          <span class="watch-dot"><svg class="watch-play" width="12" height="12" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M8 5.5v13a1 1 0 001.5.86l10.5-6.5a1 1 0 000-1.72L9.5 4.64A1 1 0 008 5.5z"/></svg></span>
+          See how it works
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-device" role="img" aria-label="Orbit's Today screen: a task list beside the day's schedule, turning into a month calendar as you scroll">
+      <div class="win-bar"><span style="background:#FF5F57"></span><span style="background:#FEBC2E"></span><span style="background:#28C840"></span></div>
+      <div class="win-body">
+        <div class="rail">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M9 4.5v15"/></svg>
+          <span style="height:10px"></span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          <span style="height:10px"></span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></svg>
+          <span class="rail-sep"></span>
+          <span class="rail-item"><span class="rail-hl day-out"></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="3.5"/><path d="M12 3v2M12 19v2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M3 12h2M19 12h2M5.6 18.4L7 17M17 7l1.4-1.4"/></svg></span>
+          <span style="height:6px"></span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3.5 13l2.5-7h12l2.5 7v5a1.5 1.5 0 01-1.5 1.5h-14A1.5 1.5 0 013.5 18v-5zM3.5 13h5l1 2h5l1-2h5"/></svg>
+          <span style="height:6px"></span>
+          <span class="rail-item"><span class="rail-hl month-in"></span><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="6" r="1.7"/><circle cx="12" cy="6" r="1.7"/><circle cx="18" cy="6" r="1.7"/><circle cx="6" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="18" cy="12" r="1.7"/><circle cx="6" cy="18" r="1.7"/><circle cx="12" cy="18" r="1.7"/><circle cx="18" cy="18" r="1.7"/></svg></span>
+          <span class="rail-sep"></span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="13" r="7.5"/><path d="M12 9.5V13l2 1.5M9.5 3h5"/></svg>
+          <span style="height:6px"></span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.2l2.4 2.4 4.6-5"/></svg>
+          <span style="height:6px"></span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M7 3.5h10M7 20.5h10M8 3.5c0 5 8 5 8 8.5s-8 3.5-8 8.5M16 3.5c0 5-8 5-8 8.5s8 3.5 8 8.5"/></svg>
+          <span style="margin-top:auto"></span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.6 1.6 0 00-1.8-.3 1.6 1.6 0 00-1 1.5V21a2 2 0 01-4 0v-.1a1.6 1.6 0 00-1-1.5 1.6 1.6 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.6 1.6 0 00.3-1.8 1.6 1.6 0 00-1.5-1H3a2 2 0 010-4h.1a1.6 1.6 0 001.5-1 1.6 1.6 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.6 1.6 0 001.8.3H9a1.6 1.6 0 001-1.5V3a2 2 0 014 0v.1a1.6 1.6 0 001 1.5 1.6 1.6 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.6 1.6 0 00-.3 1.8V9a1.6 1.6 0 001.5 1H21a2 2 0 010 4h-.1a1.6 1.6 0 00-1.5 1z"/></svg>
+        </div>
+
+        <div class="day day-out">
+          <div class="day-head">
+            <span class="day-date" data-today-long>Tuesday, December 1
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></span>
+            <span class="day-hl"><span data-hl1></span><br><span class="day-hl2"><span data-hl2></span><svg width="100%" height="10" viewBox="0 0 300 10" preserveAspectRatio="none" fill="none"><path d="M2 8c14-4 40-5 80-4 50 1.3 96 2 150-.5 22-1 44-1.5 66-.8" stroke="#56636A" stroke-width="2" stroke-linecap="round"/></svg></span></span>
+          </div>
+          <div class="quickadd">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#E6ECEE" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            <span class="quickadd-text">Add something to today, like "call the dentist tomorrow at 3"</span>
+            <span class="quickadd-tpl">Template<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span>
+          </div>
+          <div class="day-cols">
+            <div class="hero-groups" id="hero-groups"></div>
+            <div class="sched">
+              <div class="sec-head"><span class="serif-i">Schedule</span><span class="seg"><span class="on">Day</span><span>Week</span><span>Month</span></span></div>
+              <div class="sched-grid" id="hero-sched"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="month month-in" id="month">
+          <div class="month-head">
+            <span class="month-title">December 2026</span>
+            <span class="round-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></span>
+            <span class="round-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></span>
+            <span class="month-today">Today</span>
+            <span style="flex:1"></span>
+            <span class="seg"><span>Day</span><span>Week</span><span class="on">Month</span></span>
+          </div>
+          <div class="month-dow"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FREE -->
+<section id="free" class="pin pin-free dark">
+  <div class="stage stage-center">
+    <span class="eyebrow" style="color:#FF8A5B">Pricing</span>
+    <div class="free-words">
+      <h2 class="fw1 big-free">$0.</h2>
+      <span class="fw2 big-word" aria-hidden="true">Every feature.</span>
+      <span class="fw3 big-word" aria-hidden="true">No Pro plan.</span>
+      <span class="fw4 big-word" aria-hidden="true">No trial.</span>
+      <span class="fw5 big-word" style="color:#FF8A5B">Just free.</span>
+    </div>
+    <p class="lede lede-dark">The focus timer, habits, countdowns, calendar, all of it. Nothing is locked behind a paywall, and nothing ever will be.</p>
+  </div>
+</section>
+
+<!-- ORBIT -->
+<section id="features" class="pin pin-orbit">
+  <div class="stage stage-split">
+    <div class="orbit-copy">
+      <div class="orbit-words">
+        <span class="ow1">Your to-dos.</span>
+        <span class="ow2">Your meetings.</span>
+        <span class="ow3">Your habits.</span>
+        <span class="ow4">Your big dates.</span>
+        <span class="ow5" style="color:#C8461A">One screen.</span>
+      </div>
+      <p class="lede lede-muted" style="max-width:440px">Orbit pulls everything that wants your time onto a single view of today, so you can see if it all fits before the day starts.</p>
+    </div>
+
+    <div class="orbit-wrap" aria-hidden="true">
+      <div class="orbit">
+        <div class="ring r3" style="inset:0">
+          <div class="sat" style="left:14.6%;top:14.6%"><div class="unspin"><div class="g4"><div class="chip"><b class="num">12</b>days to Lisbon</div></div></div></div>
+          <div class="sat" style="left:100%;top:50%"><div class="unspin"><div class="g3"><div class="chip"><span style="display:flex;gap:3px"><i class="dot-g"></i><i class="dot-g"></i><i class="dot-g"></i></span>Run · 3 days</div></div></div></div>
+          <div class="sat" style="left:30%;top:95.8%"><div class="unspin"><div class="g4"><div class="chip"><b class="num">30</b>days to lease renewal</div></div></div></div>
+        </div>
+        <div class="ring r2" style="inset:16%">
+          <div class="sat" style="left:50%;top:0"><div class="unspin"><div class="g2"><div class="chip chip-dark">Design review<span>2:30 – 3:15</span></div></div></div></div>
+          <div class="sat" style="left:6%;top:74%"><div class="unspin"><div class="g2"><div class="chip chip-dark">Call with Sam<span>4:00 – 4:30</span></div></div></div></div>
+          <div class="sat" style="left:94%;top:74%"><div class="unspin"><div class="g3"><div class="chip"><i class="dot-g"></i>Read 20 pages</div></div></div></div>
+        </div>
+        <div class="ring r1" style="inset:32%">
+          <div class="sat" style="left:85%;top:15%"><div class="unspin"><div class="g1"><div class="chip chip-sm"><i class="todo"></i>Send invoice</div></div></div></div>
+          <div class="sat" style="left:15%;top:85%"><div class="unspin"><div class="g1"><div class="chip chip-sm"><i class="todo"></i>Groceries</div></div></div></div>
+        </div>
+        <div class="core"><span class="core-dow" data-today-dow>TUE</span><span class="core-num" data-today-num>1</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TILES -->
+<section class="tiles">
+  <div class="wrap">
+    <h2 class="reveal tiles-title">Small app.<br><span style="color:#6E6E73">Does a lot.</span></h2>
+    <div class="tile-grid">
+      <div class="reveal tile tile-tasks">
+        <div class="tile-copy">
+          <h3>A to-do list that knows what time it is.</h3>
+          <p>Give each task a rough length. Orbit adds it up against your free hours. Try checking one off.</p>
+        </div>
+        <div class="tasks-card">
+          <div class="tasks-head"><span>Today</span><span class="left" data-left aria-live="polite"></span></div>
+          <div id="tile-tasks"></div>
+        </div>
+      </div>
+      <div class="tile-stack">
+        <div class="reveal tile">
+          <h3 class="h3-sm">Habits next to your plans, not in another app.</h3>
+          <div class="habits" id="habits"></div>
+        </div>
+        <div class="reveal tile tile-dark tile-count">
+          <h3 class="h3-sm" style="max-width:220px">Countdowns for the dates that matter.</h3>
+          <div class="count"><span class="count-num">12</span><span class="count-lbl">days to Lisbon</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOCUS -->
+<section class="pin pin-focus dark">
+  <div class="stage stage-center" style="gap:40px">
+    <h2 class="h2-xl">25 minutes. One thing.</h2>
+    <div class="timer" role="img" aria-label="Focus timer counting down from 25 minutes">
+      <svg width="300" height="300" viewBox="0 0 280 280" fill="none" aria-hidden="true"><circle cx="140" cy="140" r="124" stroke="#2C2C2E" stroke-width="8"/><circle class="ringfill" cx="140" cy="140" r="124" stroke="#FF8A5B" stroke-width="8" stroke-linecap="round" stroke-dasharray="779" stroke-dashoffset="250" transform="rotate(-90 140 140)"/></svg>
+      <div class="timer-in"><span class="mins"></span><span class="timer-task">Q1 budget draft</span></div>
+    </div>
+    <p class="lede lede-dark" style="max-width:520px">A built-in pomodoro timer that starts from any task and logs the time to it.</p>
+  </div>
+</section>
+
+<!-- IOS / DUO -->
+<section id="ios" class="pin pin-duo">
+  <div class="stage stage-split" style="gap:48px">
+    <div class="duo-copy">
+      <span class="eyebrow" style="color:#C8461A">iOS</span>
+      <h2 class="h2-lg">Made for iPhone.<br><span style="color:#6E6E73">Unfolds on iPhone Duo.</span></h2>
+      <p class="body-lg">Open iPhone Duo and Orbit splits into two panes: your list on one side, your day on the other. Fold it shut and Today is right there on the outer screen.</p>
+      <div class="badges">
+        <span class="badge"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1D1D1F" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>Available for iOS</span>
+        <span class="badge badge-dark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#FF8A5B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M12 4.5v15"/></svg>Optimized for iPhone Duo</span>
+      </div>
+    </div>
+    <div class="duo-wrap">
+      <div class="duo" role="img" aria-label="Orbit open on iPhone Duo, task list on the left pane and the day's schedule on the right">
+        <div class="duo-left">
+          <div class="duo-screen duo-screen-l">
+            <span class="duo-date" data-today-long>Tuesday, December 1</span>
+            <span class="duo-hl"><span data-hl1></span><br><i data-hl2></i></span>
+            <div id="duo-groups" class="duo-groups"></div>
+          </div>
+        </div>
+        <div class="duo-hinge" aria-hidden="true"></div>
+        <div class="duo-right">
+          <div class="duo-screen duo-screen-r">
+            <div class="sec-head sec-head-sm"><span class="serif-i">Schedule</span><span class="seg">Day</span></div>
+            <div class="sched-grid" id="duo-sched" style="margin-top:0"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRIVACY -->
+<section id="privacy" class="privacy">
+  <div class="privacy-head">
+    <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#1D1D1F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 018 0v3"/></svg>
+    <h2 class="h2-xl" style="line-height:1.02">
+      <span class="lit" style="display:block">Your plans are yours.</span>
+      <span class="lit" style="display:block">We don't want them.</span>
+    </h2>
+  </div>
+  <div class="facts">
+    <div class="reveal fact"><b>No account.</b><span>Open it and start. No sign-up, no email, no password.</span></div>
+    <div class="reveal fact"><b>No data saved.</b><span>We don't keep your tasks, events or habits on our servers.</span></div>
+    <div class="reveal fact"><b>No tracking.</b><span>No analytics watching how you use it. No ads.</span></div>
+    <div class="reveal fact"><b>Nothing sold.</b><span>There's nothing to sell, because we never had it.</span></div>
+  </div>
+  <a class="link" href="privacy.html" style="font-size:17px">Read the full privacy policy</a>
+</section>
+
+<!-- GET -->
+<section id="get" class="get">
+  <div class="reveal get-in">
+    <img src="img/icon-256.png" width="112" height="112" alt="Orbit app icon" class="get-icon">
+    <h2 class="h2-get">Get Orbit.<br><span style="color:#C8461A">It's free.</span></h2>
+    <p class="lede lede-muted">All of it, for everyone, no catch.</p>
+    <a href="#get" class="store" data-download>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14"/></svg>
+      <span class="store-txt"><small>Download on the</small>App Store</span>
+    </a>
+    <span class="small-muted" data-soon hidden>Coming soon to the App Store.</span>
+    <span class="small-muted">Free · Requires iOS · Works great on iPhone Duo</span>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <span>Copyright © 2026 Orbit. Free, forever.</span>
+  <nav aria-label="Footer">
+    <a href="privacy.html">Privacy policy</a>
+    <a href="#features">Features</a>
+    <a href="#get" data-download>Download</a>
+  </nav>
+</footer>
+
+</div>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
